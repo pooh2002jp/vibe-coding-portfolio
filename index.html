@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markus Räikkönen — Product Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__dots" aria-hidden="true">
+          <span class="logo__dot logo__dot--purple"></span>
+          <span class="logo__dot logo__dot--green"></span>
+          <span class="logo__dot logo__dot--yellow"></span>
+          <span class="logo__dot logo__dot--blue"></span>
+        </span>
+        <span class="logo__text">leFolio</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" aria-label="メインナビゲーション">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">About Me</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="section-label">
+            <span class="section-label__line"></span>
+            Product Designer
+          </p>
+          <h1 class="hero__title">Markus Räikkönen</h1>
+          <p class="hero__desc">I am a freelance product designer. Let's work together.</p>
+          <div class="cta-group">
+            <a href="#contact" class="btn btn--primary">Contact Me</a>
+            <a href="#" class="btn btn--link">Download CV</a>
+          </div>
+          <div class="dot-grid dot-grid--green" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__shape">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=800&fit=crop&crop=face"
+              alt="Markus Räikkönen"
+              class="hero__image"
+            >
+          </div>
+          <span class="deco-circle deco-circle--1" aria-hidden="true"></span>
+          <span class="deco-circle deco-circle--2" aria-hidden="true"></span>
+          <span class="deco-circle deco-circle--3" aria-hidden="true"></span>
+          <span class="deco-dots deco-dots--hero" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Services Section -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <div class="services" id="services">
+          <div class="services__grid">
+            <article class="service-card">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="20" cy="16" r="8" stroke="currentColor" stroke-width="2.5"/>
+                  <path d="M8 40c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle cx="36" cy="36" r="8" stroke="currentColor" stroke-width="2.5"/>
+                  <path d="M40 32l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">User Research</h3>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M8 40l12-28 8 16 8-8 12 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="20" cy="12" r="4" stroke="currentColor" stroke-width="2.5"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Visual Design</h3>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="12" y="6" width="24" height="36" rx="3" stroke="currentColor" stroke-width="2.5"/>
+                  <path d="M20 38h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M18 22l4 4 8-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">User Testing</h3>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="6" y="6" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                  <rect x="26" y="6" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                  <rect x="6" y="26" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                  <rect x="26" y="26" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Prototyping</h3>
+            </article>
+          </div>
+          <svg class="services__lines" viewBox="0 0 400 400" aria-hidden="true">
+            <line x1="200" y1="100" x2="200" y2="300" stroke="#E8E0FF" stroke-width="2"/>
+            <line x1="100" y1="200" x2="300" y2="200" stroke="#E8E0FF" stroke-width="2"/>
+          </svg>
+        </div>
+
+        <div class="about__content">
+          <span class="deco-triangle" aria-hidden="true"></span>
+          <p class="section-label">
+            <span class="section-label__line"></span>
+            About Me
+          </p>
+          <h2 class="about__title">Better design, better experiences</h2>
+          <div class="about__text">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis.</p>
+          </div>
+          <div class="cta-group">
+            <a href="#contact" class="btn btn--primary">Contact Me</a>
+            <a href="#" class="btn btn--link">Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Media & Skills Section -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="media-showcase">
+          <span class="deco-dots deco-dots--media-left" aria-hidden="true"></span>
+          <span class="deco-dots deco-dots--media-right" aria-hidden="true"></span>
+
+          <article class="media-card">
+            <div class="media-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=800&h=500&fit=crop"
+                alt="Markus at work"
+                class="media-card__image"
+              >
+            </div>
+            <div class="media-player">
+              <button class="media-player__play" aria-label="再生">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </button>
+              <div class="media-player__track">
+                <div class="media-player__progress" style="width: 65%"></div>
+              </div>
+              <span class="media-player__time">4:23 min</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="container skills__inner">
+        <div class="skills__intro">
+          <p class="section-label">
+            <span class="section-label__line"></span>
+            My Skills
+          </p>
+          <h2 class="skills__title">Things I can do for my clients</h2>
+          <p class="skills__desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <div class="cta-group">
+            <a href="#contact" class="btn btn--primary">Hire Me</a>
+            <a href="#" class="btn btn--link">Download CV</a>
+          </div>
+        </div>
+
+        <div class="skills__cards">
+          <span class="deco-dots deco-dots--skills" aria-hidden="true"></span>
+          <svg class="skills__lines" viewBox="0 0 500 500" aria-hidden="true">
+            <path d="M125 125 L375 125 L375 375 L125 375 Z" fill="none" stroke="#C5E4F5" stroke-width="2" stroke-dasharray="6 4"/>
+            <line x1="250" y1="125" x2="250" y2="375" stroke="#C5E4F5" stroke-width="2"/>
+            <line x1="125" y1="250" x2="375" y2="250" stroke="#C5E4F5" stroke-width="2"/>
+          </svg>
+
+          <article class="skill-card skill-card--1">
+            <h3 class="skill-card__title">Brand Identity</h3>
+            <p class="skill-card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam quis nostrud.</p>
+            <a href="#" class="skill-card__link">Explore More</a>
+          </article>
+
+          <article class="skill-card skill-card--2">
+            <h3 class="skill-card__title">Product Design</h3>
+            <p class="skill-card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam quis nostrud.</p>
+            <a href="#" class="skill-card__link">Explore More</a>
+          </article>
+
+          <article class="skill-card skill-card--3">
+            <h3 class="skill-card__title">Interaction Design</h3>
+            <p class="skill-card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam quis nostrud.</p>
+            <a href="#" class="skill-card__link">Explore More</a>
+          </article>
+
+          <article class="skill-card skill-card--4">
+            <h3 class="skill-card__title">App Design</h3>
+            <p class="skill-card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam quis nostrud.</p>
+            <a href="#" class="skill-card__link">Explore More</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container contact__inner">
+        <h2 class="contact__title">Get in Touch</h2>
+        <p class="contact__desc">Ready to start your next project? Let's talk.</p>
+        <a href="mailto:hello@markus.design" class="btn btn--primary">hello@markus.design</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Markus Räikkönen. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
