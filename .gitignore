@@ -1,0 +1,4 @@
+# GitHub tokens and keys — never commit
+github_pat_*
+*.pem
+.env
